@@ -263,11 +263,11 @@
       "pan": "https://wwanv.lanzoum.com/ivFyp3y7sdde"
     },
     {
-      "icon": "/icons/quickscan.png",
-      "name": "QuickScan",
+      "icon": "/icons/purescan.png",
+      "name": "PureScan",
       "desc": "屏幕扫码工具",
-      "website": "https://github.com/yoli-mi/quickscan",
-      "pan": "https://share.feijipan.com/s/7vzFYZ0m"
+      "website": "https://github.com/Nepg/pure-scan"
+
     },
     {
       "icon": "/icons/Dismpp.ico",
