@@ -441,15 +441,15 @@
       "pan": "https://cloud.189.cn/web/share?code=3QVbQjBzmu2q（访问码：5krq）"
     },
     {
-      "icon": "/icons/helium.png",
-      "name": "Helium",
+      "icon": "/icons/ungoogled-chromium.png",
+      "name": "ungoogled-chromium",
       "desc": "",
       "keywords": [
         "浏览器",
         "Chromium 内核"
       ],
-      "website": "https://github.com/imputnet/helium",
-      "pan": "https://share.feijipan.com/s/buzGTxRA"
+      "website": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
+      "pan": "https://share.feijipan.com/s/MUgH76ED"
     },
     {
       "icon": "/icons/PDFgear.png",
